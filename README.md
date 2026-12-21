@@ -21,19 +21,16 @@ Try asking:
 
 | Component | Purpose |
 |---|---|
-| MCP server `https://api.polidict.com/mcp` | 13 tools for words, groups, images, progress and practice |
+| MCP server `https://api.polidict.com/mcp` | 14 tools for words, groups, images, progress and practice |
 | Skill `manage-vocabulary` | How to add, edit and organize words, images and groups safely |
 | Skill `practice-vocabulary` | How to run exercises, grade attempts and save only confirmed results |
 
 ## Install
 
-In Claude Code:
-
-```text
-/plugin install polidict --marketplace solomkinmv/polidict-ai-assistants
-```
-
-In Claude, ChatGPT and other apps, install Polidict from the app's plugin or connector directory, or add the MCP server URL `https://api.polidict.com/mcp` as a custom connector.
+- **Claude** (claude.ai, the desktop and mobile apps, and Cowork): open [Plugins](https://claude.ai/customize/plugins), search for Polidict and add it. A plugin added on claude.ai also appears in Claude Code.
+- **Claude Code:** run `/plugin directory` and choose Polidict.
+- **ChatGPT:** install [Polidict from the ChatGPT plugin directory](https://chatgpt.com/plugins/plugin_asdk_app_6ac864bba4a88191830ff3ee735e2307).
+- **Other apps:** add the MCP server URL `https://api.polidict.com/mcp` as a custom connector.
 
 ## Requirements
 

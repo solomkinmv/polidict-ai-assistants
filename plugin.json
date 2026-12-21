@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "polidict",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "Browse and enrich your vocabulary, organize groups, and practice with your learning progress.",
   "author": {
     "name": "Polidict",
