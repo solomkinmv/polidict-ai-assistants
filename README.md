@@ -28,7 +28,7 @@ Try asking:
 ## Install
 
 - **Claude** (claude.ai, the desktop and mobile apps, and Cowork): open [Plugins](https://claude.ai/customize/plugins), search for Polidict and add it. A plugin added on claude.ai also appears in Claude Code.
-- **Claude Code:** run `/plugin directory` and choose Polidict.
+- **Claude Code:** sign in with the same claude.ai account and the plugin syncs automatically.
 - **ChatGPT:** install [Polidict from the ChatGPT plugin directory](https://chatgpt.com/plugins/plugin_asdk_app_6ac864bba4a88191830ff3ee735e2307).
 - **Other apps:** add the MCP server URL `https://api.polidict.com/mcp` as a custom connector.
 
