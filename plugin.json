@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "polidict",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Browse and enrich your vocabulary, organize groups, and practice with your learning progress.",
   "author": {
     "name": "Polidict",
@@ -34,8 +34,6 @@
           "Add resilient with a meaning and two examples.",
           "Help me practice five words, one at a time."
         ],
-        "logo": "./assets/icon.png",
-        "composerIcon": "./assets/icon.png",
         "supportURL": "https://polidict.com/en#contact"
       },
       "review": {

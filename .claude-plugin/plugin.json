@@ -1,7 +1,7 @@
 {
   "name": "polidict",
   "displayName": "Polidict",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Build, organize and practice your Polidict vocabulary: save words with meanings and examples, manage word groups, and run spaced-repetition practice.",
   "author": {
     "name": "Polidict",
@@ -16,7 +16,6 @@
     "flashcards",
     "spaced repetition"
   ],
-  "icon": "./assets/icon.png",
   "documentationUrl": "https://polidict.com/en/ai/mcp",
   "supportUrl": "https://polidict.com/en#contact",
   "privacyPolicyUrl": "https://polidict.com/privacy-policy",
